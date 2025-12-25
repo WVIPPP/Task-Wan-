@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447098244696",
+    "project_id": "taskwan-5947f",
+    "storage_bucket": "taskwan-5947f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447098244696:android:2da61e306a4713f46f842d",
+        "android_client_info": {
+          "package_name": "com.wvippp.task_wan_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAavv4bd-JUu3PDuqbC7JFQIdvaM23FxQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
